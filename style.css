@@ -1,0 +1,172 @@
+/* === RESET === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #dfe6ee; /* outer background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* === A4 PAGE === */
+.resume {
+  display: flex;
+  width: 210mm;
+  height: 297mm;
+  background: #fff;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+  border-radius: 4px;
+  padding: 10mm; /* slight margin for border spacing */
+}
+
+/* === LEFT SIDEBAR === */
+.left {
+  width: 34%;
+  background: #e3edff;
+  color: #111;
+  padding: 15px 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-right: 3px solid #000;
+}
+
+/* === PROFILE SECTION === */
+.profile {
+  text-align: center;
+}
+
+.profile img {
+  width: 145px;
+  height: 145px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #444;
+  margin-bottom: 12px;
+}
+
+.profile h1 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #000;
+}
+
+.profile .title {
+  font-size: 1rem;
+  color: #333;
+  margin-top: 6px;
+  font-weight: 500;
+}
+
+/* === LEFT SECTIONS === */
+.section {
+  margin-top: 15px;
+}
+
+.section h2 {
+  font-size: 1.05rem;
+  border-bottom: 2px solid #000;
+  padding-bottom: 4px;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+  color: #000;
+}
+
+.section p,
+.section ul {
+  font-size: 0.92rem;
+  margin-top: 5px;
+  color: #333;
+  line-height: 1.5;
+}
+
+.section ul {
+  list-style: disc;
+  margin-left: 18px;
+}
+
+.skills ul li,
+.achievements ul li {
+  margin-bottom: 5px;
+}
+
+/* === RIGHT SIDE === */
+.right {
+  width: 66%;
+  padding: 0 25px;
+  background: #fafafa;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly; /* evenly distribute content */
+}
+
+/* === RIGHT SECTIONS === */
+.right section {
+  margin: 0; /* remove extra spacing between sections */
+}
+
+.right h2 {
+  font-size: 1.2rem;
+  color: #000;
+  border-bottom: 2px solid #000;
+  padding-bottom: 4px;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+  line-height: 1.8;
+}
+
+.right p {
+  font-size: 0.95rem;
+  color: #333;
+  line-height: 2.5;
+}
+
+.edu,
+.proj {
+  margin-bottom: 10px;
+}
+
+.edu h3,
+.proj h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #111;
+  margin-bottom: 4px;
+  line-height: 1.8;
+}
+
+.edu span,
+.proj p {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* === PERFECT FILL ADJUSTMENT === */
+.left,
+.right {
+  height: 100%;
+}
+
+/* === PRINT STYLE === */
+@page {
+  size: A4;
+  margin: 0;
+}
+
+@media print {
+  body {
+    background: none;
+  }
+  .resume {
+    box-shadow: none;
+    border: none;
+    padding: 0;
+  }
+}
